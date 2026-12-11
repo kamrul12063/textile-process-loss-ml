@@ -1,0 +1,7 @@
+{
+  "rows_train": 47762,
+  "rows_test": 11868,
+  "MAE": 0.099,
+  "exact_after_rounding": 0.9581,
+  "within_1pct": 0.9761
+}

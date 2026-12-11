@@ -1,7 +1,11 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
-*.joblib
+.pytest_cache/
 *.xlsx
 *.csv
+!examples_orders.csv
+*.joblib
+!models/process_loss_lgbm.joblib
+predictions.csv
 .env
